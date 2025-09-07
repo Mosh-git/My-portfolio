@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of a Computer Science graduate specializing in web development. Skills: JavaScript, HTML, CSS, PHP, Python, SQL.">
+    <title>Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <div id="terminal-easter-egg" class="terminal-hidden">
+        <div class="terminal-bar">
+            <span class="circle red"></span>
+            <span class="circle yellow"></span>
+            <span class="circle green"></span>
+        </div>
+        <div class="terminal-content">
+            <span>&gt; Hello World! Welcome to my portfolio.</span>
+        </div>
+    </div>
+    <header>
+        <nav>
+            <div class="logo"><img src="assets/4.jpg"
+                    style="width:80px;height:80px;border-radius:50%;object-fit:cover;border:2px solid #2563eb;box-shadow:0 2px 8px rgba(37,99,235,0.10);"
+                    alt="Logo"></div>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" aria-label="Toggle dark/light mode">🌙</button>
+        </nav>
+    </header>
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-flex" style="display:flex;align-items:center;gap:32px;flex-wrap:wrap;">
+                <div class="hero-photo" style="flex-shrink:0;">
+                    <img src="me.jpg" alt="David Mushabe"
+                        style="width:140px;height:160px;border-radius:50%;object-fit:cover;border:2px solid #2563eb;box-shadow:0 2px 8px rgba(37,99,235,0.10);">
+                </div>
+                <div class="hero-info">
+                    <h1>Hi, I'm Mushabe David, a Web Developer</h1>
+                    <p>Computer Science Student | Passionate about building modern web experiences</p>
+                    <a href="#projects" class="cta">View My Work</a>
+                </div>
+            </div>
+        </section>
+        <section id="skills" class="skills">
+            <h2>Skills & Technologies</h2>
+            <div class="skills-carousel">
+                <div class="skills-list">
+                    <div class="skill"><img src="assets/html.svg" alt="HTML">HTML5</div>
+                    <div class="skill"><img src="assets/css.svg" alt="CSS">CSS3</div>
+                    <div class="skill"><img src="assets/php.svg" alt="PHP">PHP</div>
+                    <div class="skill"><img src="assets/cpp.svg" alt="C++">C++</div>
+                    <div class="skill"><img src="assets/sql.svg" alt="SQL">SQL</div>
+                    <div class="skill"><img src="assets/js.svg" alt="JavaScript">JavaScript</div>
+                </div>
+            </div>
+        </section>
+        <section id="projects" class="projects">
+            <h2>Projects</h2>
+            <div class="project-filters">
+                <button data-filter="all" class="active">All</button>
+                <button data-filter="js">JavaScript</button>
+                <button data-filter="cpp">C++</button>
+                <button data-filter="php">PHP</button>
+            </div>
+            <div class="projects-list">
+                <!-- Example Project Card -->
+                <div class="project-card js">
+                    <h3>Portfolio Website</h3>
+                    <p>Modern, responsive portfolio built with HTML, CSS, JavaScript.</p>
+                    <span class="tech">HTML, CSS, JS</span>
+                    <a href="https://github.com/yourusername/portfolio" target="_blank">GitHub</a>
+                    <a href="#" target="_blank">Live Demo</a>
+                </div>
+                <div class="project-card cpp">
+                    <h3>Smart Door Lock</h3>
+                    <p>A secure and automated door lock system that utilizes One-Time Password (OTP) for authentication.
+                    </p>
+                    <span class="tech">C++</span>
+                    <a href="https://github.com/Mosh-git/Smart-door-" target="_blank">GitHub</a>
+                </div>
+
+
+
+                <div class="project-card cpp">
+                    <h3>Intelligent Lighting System</h3>
+                    <p>An Automatic and Manual controlled light system in C++.</p>
+                    <span class="tech">C++</span>
+                    <a href="https://github.com/GAT301-2024/Mushabe-David-24-U-3012-GCS" target="_blank">GitHub</a>
+                </div>
+                <div class="project-card php">
+                    <h3>Blog Platform</h3>
+                    <p>Simple blog platform with PHP and SQL database.</p>
+                    <span class="tech">PHP, SQL</span>
+                    <a href="https://github.com/Mosh-git/blog-platform" target="_blank">GitHub</a>
+                </div>
+                <div class="project-card php">
+                    <h3>School Management System</h3>
+                    <p>A comprehensive HTML, CSS, JS and PHP Website designed to streamline administrative tasks.
+                        It features secure role-based logins for administrators, teachers, and students,
+                        managing data for courses, grades, and attendance through efficient file handling.</p>
+                    <span class="tech">HTML, CSS, JS, PHP</span>
+                    <a href="https://github.com/Mosh-git/Website-design-" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </section>
+        <section id="about" class="about">
+            <h2>About Me</h2>
+            <p>I am a Computer Science student with a passion for web development and problem-solving. I enjoy building
+                scalable, user-friendly web applications and continuously learning new technologies. My career goal is
+                to become a full-stack developer and contribute to impactful projects.</p>
+        </section>
+        <section id="resume" class="resume">
+            <h2>Resume</h2>
+            <a href="assets/Resume.pdf" download class="resume-link">Download My CV (PDF)</a>
+        </section>
+        <section id="contact" class="contact">
+            <h2>Contact Me</h2>
+            <div class="social-links" style="display:flex;flex-direction:column;gap:16px;align-items:flex-start;">
+                <div>
+                    <img src="assets/email.svg" alt="Email"
+                        style="width:24px;height:24px;vertical-align:middle;margin-right:8px;">
+                    <a href="mailto:mushabedavid2002@gmail.com"
+                        style="font-weight:500;color:#2563eb;text-decoration:none;">Email</a>
+                </div>
+                <div>
+                    <img src="assets/github.svg" alt="GitHub"
+                        style="width:24px;height:24px;vertical-align:middle;margin-right:8px;">
+                    <a href="https://github.com/Mosh-git" target="_blank">GitHub</a>
+                </div>
+                <div>
+                    <img src="assets/linkedin.svg" alt="LinkedIn"
+                        style="width:24px;height:24px;vertical-align:middle;margin-right:8px;">
+                    <a href="https://www.linkedin.com/in/mushabe-david-92414a344?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                        target="_blank">LinkedIn</a>
+                </div>
+                <div>
+                    <img src="assets/phone.svg" alt="Phone"
+                        style="width:24px;height:24px;vertical-align:middle;margin-right:8px;">
+                    <span style="font-weight:500;color:#2563eb;">Tel: 0703549588, 0784357866</span>
+                </div>
+            </div>
+            <h4
+                style="text-align:center; margin: 2rem 0 0 0; color: var(--primary); font-size: 1.3rem; font-weight: 600;">
+                Code. Create. Connect!
+            </h4>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 [David]. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
